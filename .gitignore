@@ -1,0 +1,8 @@
+venv/
+saved_models/
+*.pkl
+*.joblib
+*.h5
+*.keras
+__pycache__/
+*.pyc

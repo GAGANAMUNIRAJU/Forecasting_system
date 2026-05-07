@@ -1,0 +1,44 @@
+State,Best_Model
+Alabama,Prophet
+Arizona,Prophet
+Arkansas,SARIMA
+California,Prophet
+Colorado,LSTM
+Connecticut,SARIMA
+Florida,Prophet
+Georgia,Prophet
+Illinois,Prophet
+Indiana,Prophet
+Iowa,Prophet
+Kansas,Prophet
+Kentucky,SARIMA
+Louisiana,Prophet
+Maine,XGBoost
+Maryland,Prophet
+Massachusetts,LSTM
+Michigan,SARIMA
+Minnesota,Prophet
+Mississippi,Prophet
+Missouri,Prophet
+Nebraska,SARIMA
+Nevada,Prophet
+New Hampshire,Prophet
+New Mexico,Prophet
+New York,Prophet
+North Carolina,SARIMA
+Ohio,SARIMA
+Oklahoma,SARIMA
+Oregon,Prophet
+Pennsylvania,SARIMA
+Rhode Island,SARIMA
+South Carolina,Prophet
+South Dakota,SARIMA
+Tennessee,SARIMA
+Texas,Prophet
+Utah,Prophet
+Vermont,XGBoost
+Virginia,SARIMA
+Washington,Prophet
+West Virginia,Prophet
+Wisconsin,Prophet
+Wyoming,SARIMA
